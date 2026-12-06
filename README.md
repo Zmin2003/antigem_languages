@@ -21,16 +21,16 @@ tap the language to show the app in it.
 <!-- languages:start -->
 | Language | | Translated | By | File |
 |---|---|---|---|---|
-| Arabic | العربية | 90% | [AbdulAziz-Hatem](https://github.com/AbdulAziz-Hatem) | [ar](languages/ar/ar.json) |
-| Bengali | বাংলা | 100% | [MD Tamim Hasan Akando](https://github.com/mthtamim) | [bn](languages/bn/bn.json) |
-| Chinese (Simplified) | 简体中文 | 97% | [Zmin](https://github.com/Zmin2003) | [zh-hans](languages/zh-Hans/zh-hans.json) |
-| Hindi | हिन्दी | 86% | AntiGem AI | [hi](languages/hi/hi.json) |
-| Nepali | नेपाली | 86% | AntiGem AI | [ne](languages/ne/ne.json) |
-| Pirate English (TEST) · Test only, not for use | Pirate Speak | 44% | [AntiGem](https://github.com/Santoshkurmi) | [en-pirate-test](languages/en/en-pirate-test.json) |
-| Russian | Русский | 67% | [kuprizzz](https://github.com/Selyrith) | [ru](languages/ru/ru.json) |
-| Spanish | Español | 85% | [Haggy Tlahuisca](https://github.com/HaggiTlahuisca) | [es](languages/es/es.json) |
-| Turkish | Türkçe | 69% | [muazzezwq](https://github.com/muazzezwq) | [turkish](languages/tr/turkish.json) |
-| Vietnamese | Tiếng Việt | 87% | AntiGem AI, [anhthao121](https://github.com/anhthao121), [huyzxr](https://github.com/huyzxr), [thtuan612](https://github.com/thtuan612) | [vi](languages/vi/vi.json) |
+| Arabic | العربية | 99% | [AbdulAziz-Hatem](https://github.com/AbdulAziz-Hatem) | [ar](languages/ar/ar.json) |
+| Bengali | বাংলা | 98% | [MD Tamim Hasan Akando](https://github.com/mthtamim) | [bn](languages/bn/bn.json) |
+| Chinese (Simplified) | 简体中文 | 99% | [Zmin](https://github.com/Zmin2003) | [zh-hans](languages/zh-Hans/zh-hans.json) |
+| Hindi | हिन्दी | 84% | AntiGem AI | [hi](languages/hi/hi.json) |
+| Nepali | नेपाली | 84% | AntiGem AI | [ne](languages/ne/ne.json) |
+| Pirate English (TEST) · Test only, not for use | Pirate Speak | 43% | [AntiGem](https://github.com/Santoshkurmi) | [en-pirate-test](languages/en/en-pirate-test.json) |
+| Russian | Русский | 65% | [kuprizzz](https://github.com/Selyrith) | [ru](languages/ru/ru.json) |
+| Spanish | Español | 83% | [Haggy Tlahuisca](https://github.com/HaggiTlahuisca) | [es](languages/es/es.json) |
+| Turkish | Türkçe | 68% | [muazzezwq](https://github.com/muazzezwq) | [turkish](languages/tr/turkish.json) |
+| Vietnamese | Tiếng Việt | 85% | AntiGem AI, [anhthao121](https://github.com/anhthao121), [huyzxr](https://github.com/huyzxr), [thtuan612](https://github.com/thtuan612) | [vi](languages/vi/vi.json) |
 <!-- languages:end -->
 
 The table and [`index.json`](index.json) are rebuilt automatically after every change.
