@@ -220,7 +220,7 @@
       "native_name": "Türkçe",
       "variant": "",
       "rtl": false,
-      "description": "AntiGem arayüzünün Türkçe çevirisi (7567/7567). AI ile çevrildi; henüz anadili konuşan biri tarafından gözden geçirilmedi.",
+      "description": "AntiGem arayüzünün Türkçe çevirisi (tam). AI ile çevrildi; ana dili konuşan biri tarafından gözden geçirilmedi.",
       "authors": [
         {
           "name": "muazzezwq",
@@ -229,15 +229,15 @@
         }
       ],
       "based_on": "",
-      "app_version": "2.0.5-beta.5",
-      "translated": 7485,
-      "outdated": 1,
+      "app_version": "2.0.7-beta.4",
+      "translated": 10978,
+      "outdated": 0,
       "total": 10978,
       "path": "languages/tr/turkish.json",
-      "commit": "82d3bf6d308f74a12be65716a96089a02a3c9a60",
-      "updated": "2026-11-25",
-      "size": 1125720,
-      "sha256": "3f7fda394874aaee77cf09df5fa80701dd1a882213e42f9bdcf75d2aa6cd559b"
+      "commit": "2e8dde7f7ba9b25398e0a5d48aed95bbff9e3dbf",
+      "updated": "2026-12-06",
+      "size": 1594348,
+      "sha256": "027f5e2d37f9a359b54628fc069c4752ead058f99b9d5f3640b44601b9815255"
     },
     {
       "id": "vi",
