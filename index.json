@@ -3,8 +3,8 @@
   "format_version": 1,
   "repository": "Santoshkurmi/antigem_languages",
   "english": {
-    "texts": 11102,
-    "sha256": "99641b94846a2d93d3c25d57156da2f46d7486537dc3db84f8131ea5c4fe419e"
+    "texts": 11105,
+    "sha256": "7afccdc33cdd3e286662017076c7ad136c2336933d4c3bdf9ba3cec9bbe184db"
   },
   "languages": [
     {
@@ -26,7 +26,7 @@
       "app_version": "2.0.7",
       "translated": 10981,
       "outdated": 0,
-      "total": 11102,
+      "total": 11105,
       "path": "languages/ar/ar.json",
       "commit": "b9f7d2404e6ebdea090ba26957a1cc5b4601a855",
       "updated": "2026-12-06",
@@ -52,7 +52,7 @@
       "app_version": "2.0.7",
       "translated": 10981,
       "outdated": 0,
-      "total": 11102,
+      "total": 11105,
       "path": "languages/bn/bn.json",
       "commit": "abba4446adea456b15191d20f4d53b5d9ef14fb7",
       "updated": "2026-12-06",
@@ -78,7 +78,7 @@
       "app_version": "2.0.7-beta.4",
       "translated": 10854,
       "outdated": 0,
-      "total": 11102,
+      "total": 11105,
       "path": "languages/zh-Hans/zh-hans.json",
       "commit": "0451938c3bcf03a33df0edba11e9a3e2c6091987",
       "updated": "2026-12-05",
@@ -103,7 +103,7 @@
       "app_version": "2.0.6-beta.3",
       "translated": 9232,
       "outdated": 0,
-      "total": 11102,
+      "total": 11105,
       "path": "languages/hi/hi.json",
       "commit": "f8aecb69f3611ed973fdf8ebefd49626c4ee86b3",
       "updated": "2026-12-01",
@@ -128,7 +128,7 @@
       "app_version": "2.0.6-beta.3",
       "translated": 9232,
       "outdated": 0,
-      "total": 11102,
+      "total": 11105,
       "path": "languages/ne/ne.json",
       "commit": "f8aecb69f3611ed973fdf8ebefd49626c4ee86b3",
       "updated": "2026-12-01",
@@ -154,12 +154,44 @@
       "app_version": "2.0.5-beta.5",
       "translated": 4782,
       "outdated": 2,
-      "total": 11102,
+      "total": 11105,
       "path": "languages/en/en-pirate-test.json",
       "commit": "b35bc4eb6ed2e856024fb33e9dffe6b8b3977f5e",
       "updated": "2026-11-27",
       "size": 778380,
       "sha256": "4eb79c6259154bba2ebd93924aa64795e8f0f44bd9f23547d8b73c241fc34f35"
+    },
+    {
+      "id": "pl",
+      "code": "pl",
+      "name": "Polish",
+      "native_name": "Polski",
+      "variant": "",
+      "rtl": false,
+      "description": "Pełne polskie tłumaczenie interfejsu AntiGem — zwięzłe, naturalne sformułowania w standardowym stylu aplikacji. Przetłumaczone z pomocą AI.",
+      "authors": [
+        {
+          "name": "AntiGem AI",
+          "role": "AI"
+        },
+        {
+          "name": "BM"
+        },
+        {
+          "name": "ShadowUSM",
+          "github": "ShadowUSM"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.7",
+      "translated": 10981,
+      "outdated": 0,
+      "total": 11105,
+      "path": "languages/pl/pl.json",
+      "commit": "6ca71aebe959665cfb6bb5fb28f7732617c850ad",
+      "updated": "2026-12-07",
+      "size": 1603219,
+      "sha256": "1b71a50b1da97ee0f1ba498ce8651ce7c59b5adb424911b4554d03c28d06973a"
     },
     {
       "id": "ru",
@@ -180,7 +212,7 @@
       "app_version": "2.0.5-beta.5",
       "translated": 7179,
       "outdated": 1,
-      "total": 11102,
+      "total": 11105,
       "path": "languages/ru/ru.json",
       "commit": "5e2d2e0798558d140fdc135e7542b1b284f10de3",
       "updated": "2026-11-25",
@@ -206,7 +238,7 @@
       "app_version": "2.0.7",
       "translated": 10981,
       "outdated": 0,
-      "total": 11102,
+      "total": 11105,
       "path": "languages/es/es.json",
       "commit": "106c5a7eef0ccb12ffb87448fd307f0f77464fcc",
       "updated": "2026-12-07",
@@ -232,7 +264,7 @@
       "app_version": "2.0.7-beta.4",
       "translated": 10978,
       "outdated": 0,
-      "total": 11102,
+      "total": 11105,
       "path": "languages/tr/turkish.json",
       "commit": "2e8dde7f7ba9b25398e0a5d48aed95bbff9e3dbf",
       "updated": "2026-12-06",
@@ -269,7 +301,7 @@
       "app_version": "2.0.7",
       "translated": 10981,
       "outdated": 0,
-      "total": 11102,
+      "total": 11105,
       "path": "languages/vi/vi.json",
       "commit": "ab46407e3d98bab68615692bc7202e86c7629f62",
       "updated": "2026-12-06",

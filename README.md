@@ -27,6 +27,7 @@ tap the language to show the app in it.
 | Hindi | हिन्दी | 83% | AntiGem AI | [hi](languages/hi/hi.json) |
 | Nepali | नेपाली | 83% | AntiGem AI | [ne](languages/ne/ne.json) |
 | Pirate English (TEST) · Test only, not for use | Pirate Speak | 43% | [AntiGem](https://github.com/Santoshkurmi) | [en-pirate-test](languages/en/en-pirate-test.json) |
+| Polish | Polski | 98% | AntiGem AI, BM, [ShadowUSM](https://github.com/ShadowUSM) | [pl](languages/pl/pl.json) |
 | Russian | Русский | 64% | [kuprizzz](https://github.com/Selyrith) | [ru](languages/ru/ru.json) |
 | Spanish | Español | 98% | [Haggy Tlahuisca](https://github.com/HaggiTlahuisca) | [es](languages/es/es.json) |
 | Turkish | Türkçe | 98% | [muazzezwq](https://github.com/muazzezwq) | [turkish](languages/tr/turkish.json) |
