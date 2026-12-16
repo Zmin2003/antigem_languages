@@ -30,6 +30,7 @@ tap the language to show the app in it.
 | Nepali | नेपाली | 81% | AntiGem AI | [ne](languages/ne/ne.json) |
 | Pirate English (TEST) · Test only, not for use | Pirate Speak | 42% | [AntiGem](https://github.com/Santoshkurmi) | [en-pirate-test](languages/en/en-pirate-test.json) |
 | Polish | Polski | 96% | AntiGem AI, BM, [ShadowUSM](https://github.com/ShadowUSM) | [pl](languages/pl/pl.json) |
+| Portuguese (Brazil) | Português (Brasil) | 100% | OPUS-MT / University of Helsinki, [Coding-BR](https://github.com/Coding-BR) | [pt-br](languages/pt-BR/pt-br.json) |
 | Russian | Русский | 63% | [kuprizzz](https://github.com/Selyrith) | [ru](languages/ru/ru.json) |
 | Spanish | Español | 99% | [Haggy Tlahuisca](https://github.com/HaggiTlahuisca) | [es](languages/es/es.json) |
 | Turkish | Türkçe | 96% | [muazzezwq](https://github.com/muazzezwq) | [turkish](languages/tr/turkish.json) |

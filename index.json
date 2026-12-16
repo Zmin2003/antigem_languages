@@ -251,6 +251,37 @@
       "sha256": "1b71a50b1da97ee0f1ba498ce8651ce7c59b5adb424911b4554d03c28d06973a"
     },
     {
+      "id": "pt-br",
+      "code": "pt-BR",
+      "name": "Portuguese (Brazil)",
+      "native_name": "Português (Brasil)",
+      "variant": "",
+      "rtl": false,
+      "description": "Brazilian Portuguese. Machine-translated with OPUS-MT and reviewed with AI assistance. Independent native-speaker review is pending.",
+      "authors": [
+        {
+          "name": "OPUS-MT / University of Helsinki",
+          "url": "https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-en-pt",
+          "role": "Machine translation"
+        },
+        {
+          "name": "Coding-BR",
+          "github": "Coding-BR",
+          "role": "Submission"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9-beta.7",
+      "translated": 11363,
+      "outdated": 0,
+      "total": 11363,
+      "path": "languages/pt-BR/pt-br.json",
+      "commit": "8aab4160d353cee56efb21df35ccec0d3bf0adfb",
+      "updated": "2026-12-15",
+      "size": 1643057,
+      "sha256": "c607f03494cc28c08054d3f0ec10063544662d92ead46361fbba04ff8ae451cc"
+    },
+    {
       "id": "ru",
       "code": "ru",
       "name": "Russian",
