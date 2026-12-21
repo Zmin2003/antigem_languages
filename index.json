@@ -334,6 +334,31 @@
       "sha256": "3fafe52dc8562d4a70a89f7822a58161d8bd52546f9de435af23fcf6a5878a53"
     },
     {
+      "id": "th",
+      "code": "th",
+      "name": "Thai",
+      "native_name": "ไทย",
+      "variant": "",
+      "rtl": false,
+      "description": "Thai translation of AntiGem, translated with AI.",
+      "authors": [
+        {
+          "name": "pigotja",
+          "github": "pigotja"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9",
+      "translated": 11363,
+      "outdated": 0,
+      "total": 11363,
+      "path": "languages/th/th.json",
+      "commit": "12a1d0aab6f8ab934cc69c189d6ea6689ee28999",
+      "updated": "2026-12-21",
+      "size": 2178216,
+      "sha256": "56af31cb95258e5ee45a4e07334a810c0922598621633b874c40f0a6725061f2"
+    },
+    {
       "id": "turkish",
       "code": "tr",
       "name": "Turkish",
