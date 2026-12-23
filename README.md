@@ -28,6 +28,7 @@ tap the language to show the app in it.
 | German | Deutsch | 100% | [Viktor Olenberg](https://github.com/Vitjao777), [GitHub Copilot](https://github.com/copilot) | [de](languages/de/de.json) |
 | Hindi | हिन्दी | 81% | AntiGem AI | [hi](languages/hi/hi.json) |
 | Indonesian | Bahasa Indonesia | 100% | [Neryou](https://github.com/Noirero) | [id](languages/id/id.json) |
+| Italian | Italiano | 95% | suka, Traduzione lingua italiana, [mirkoprx](https://github.com/mirkoprx) | [it](languages/it/it.json) |
 | Nepali | नेपाली | 81% | AntiGem AI | [ne](languages/ne/ne.json) |
 | Pirate English (TEST) · Test only, not for use | Pirate Speak | 42% | [AntiGem](https://github.com/Santoshkurmi) | [en-pirate-test](languages/en/en-pirate-test.json) |
 | Polish | Polski | 96% | AntiGem AI, BM, [ShadowUSM](https://github.com/ShadowUSM) | [pl](languages/pl/pl.json) |

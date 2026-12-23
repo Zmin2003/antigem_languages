@@ -194,6 +194,37 @@
       "sha256": "76abdd13627ca0b2250aa6d8c930b0f08f14c8ce87bbeca20877badd82a512f4"
     },
     {
+      "id": "it",
+      "code": "it",
+      "name": "Italian",
+      "native_name": "Italiano",
+      "variant": "",
+      "rtl": false,
+      "description": "Traduzione completa dell interfaccia di AntiGem in italiano.",
+      "authors": [
+        {
+          "name": "suka"
+        },
+        {
+          "name": "Traduzione lingua italiana"
+        },
+        {
+          "name": "mirkoprx",
+          "github": "mirkoprx"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9",
+      "translated": 10907,
+      "outdated": 0,
+      "total": 11363,
+      "path": "languages/it/it.json",
+      "commit": "3cfc21bd29f9112f9de3f69fe6c855bdc026898b",
+      "updated": "2026-12-23",
+      "size": 1550832,
+      "sha256": "08b11567d7804b9d3fd13f24947d958031895c9d87b1c0903508dd6edffd0474"
+    },
+    {
       "id": "ne",
       "code": "ne",
       "name": "Nepali",
