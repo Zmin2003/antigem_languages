@@ -473,18 +473,21 @@
         {
           "name": "thtuan612",
           "github": "thtuan612"
+        },
+        {
+          "name": "I intend to add this."
         }
       ],
       "based_on": "",
-      "app_version": "2.0.9",
+      "app_version": "3.0.0-beta.4",
       "translated": 11363,
       "outdated": 0,
       "total": 11363,
       "path": "languages/vi/vi.json",
-      "commit": "933dd85813a93befab3520b26d40a707b86f9191",
-      "updated": "2026-12-20",
-      "size": 1754102,
-      "sha256": "4350f34ca37329c539613ce601c5d7a748b949f92926e9ce0871b5fc35db082c"
+      "commit": "7e393300375b22beff71839f136e5c20625a08d3",
+      "updated": "2026-12-23",
+      "size": 1991362,
+      "sha256": "871ee2c527784f7ac163f42ab8d9c8b2826bb8a01e369eb223d0de4727be3e54"
     }
   ]
 }
